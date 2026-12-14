@@ -48,3 +48,5 @@ else:
         st.write('Criando um gráfico de dispersão: quilometragem x preço')
         fig_scatter = px.scatter(car_data, x="odometer", y="price")
         st.plotly_chart(fig_scatter, width="stretch")
+# Agora com a alteração do config.toml, se abre neste link localmente:
+# http://localhost:10000
