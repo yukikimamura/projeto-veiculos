@@ -4,6 +4,11 @@ import streamlit as st
 
 car_data = pd.read_csv('vehicles.csv')  # lendo os dados
 
+
+st.header('Tabela original')
+st.dataframe(car_data)
+
+
 # opcao = 'botao'  # opção de criar gráficos: 'botao' ou 'checkbox
 opcao = 'checkbox'  # opção de criar gráficos: 'botao' ou 'checkbox
 
@@ -48,5 +53,7 @@ else:
         st.write('Criando um gráfico de dispersão: quilometragem x preço')
         fig_scatter = px.scatter(car_data, x="odometer", y="price")
         st.plotly_chart(fig_scatter, width="stretch")
+
+
 # Agora com a alteração do config.toml, se abre neste link localmente:
 # http://localhost:10000
